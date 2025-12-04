@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Consulta RM - Prof. Rogério Bueno</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #e9f1ff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    header {
+      width: 100%;
+      padding: 20px;
+      background: #0b3d91;
+      color: white;
+      text-align: center;
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 900px;
+      margin-top: 20px;
+      padding: 10px;
+    }
+
+    iframe {
+      width: 100%;
+      height: 650px;
+      border: none;
+      border-radius: 10px;
+      background: white;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+
+    footer {
+      margin-top: 20px;
+      padding: 10px;
+      color: #444;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    Portal de Consulta – RM / Senha  
+  </header>
+
+  <div class="container">
+    <iframe 
+      src="https://script.google.com/macros/s/AKfycbzCpAIZKsmePm0NdQHZMdKYquRTiq3HT7k3K_n2qxCiBaP9WwQXIlTLkjsjgfsL8cSy/exec">
+    </iframe>
+  </div>
+
+  <footer>
+    Desenvolvido por Prof. Rogério Bueno da Silva – ETEC de Francisco Morato
+  </footer>
+
+</body>
+</html>
